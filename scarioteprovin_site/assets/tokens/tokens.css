@@ -1,0 +1,114 @@
+/* ============================================================
+   SCARIOT & PROVIN ADVOGADOS — Design Tokens
+   Extraído da Identidade Visual oficial (IDENTIDADE VISUAL.pdf)
+   ============================================================ */
+
+/* ---- Web fonts ---- */
+@font-face {
+  font-family: "Cinzel";
+  src: url("../fonts/Cinzel-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cinzel";
+  src: url("../fonts/Cinzel-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cinzel";
+  src: url("../fonts/Cinzel-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cinzel";
+  src: url("../fonts/Cinzel-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cinzel";
+  src: url("../fonts/Cinzel-ExtraBold.woff2") format("woff2");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Cinzel";
+  src: url("../fonts/Cinzel-Black.woff2") format("woff2");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Optima Nova LT";
+  src: url("../fonts/optima-nova-lt-regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  /* ---- Cores da marca ---- */
+  --color-black: #000000;        /* preto oficial */
+  --color-white: #FFFFFF;        /* branco oficial */
+  --color-gold: #FFCC45;         /* dourado (destaque, CTAs, ícones) */
+  --color-gold-deep: #503F00;    /* dourado escuro / oliva (fundos, hover) */
+  --color-blue-royal: #315FD5;   /* azul royal (uso alternativo) */
+  --color-gray: #BDBDBD;         /* cinza neutro */
+
+  /* ---- Escala neutra para UI (derivada do preto oficial) ---- */
+  --color-bg-dark: #0A0A0A;      /* fundo escuro principal (hero, header) */
+  --color-bg-dark-2: #161616;    /* seções escuras alternadas */
+  --color-bg-light: #FFFFFF;     /* fundo claro principal */
+  --color-bg-light-2: #F5F5F4;   /* seções claras alternadas (leve textura papel) */
+  --color-text-dark: #111111;    /* texto sobre fundo claro */
+  --color-text-light: #F5F5F5;   /* texto sobre fundo escuro */
+  --color-text-muted: #8A8A8A;   /* texto secundário */
+  --color-border: #2A2A2A;       /* bordas em fundo escuro */
+  --color-border-light: #E0E0DC; /* bordas em fundo claro */
+
+  /* ---- Estado / feedback (uso pontual, não é cor de marca) ---- */
+  --color-success: #3E7A4C;
+  --color-error: #B3402A;
+
+  /* ---- Tipografia ---- */
+  --font-display: "Cinzel", "Times New Roman", serif;      /* logotipo, títulos H1/H2 */
+  --font-heading: "Optima Nova LT", "Georgia", serif;       /* subtítulos, destaques */
+  --font-body: "Optima Nova LT", "Georgia", serif;          /* corpo de texto (ver nota) */
+
+  /* Nota: Optima Nova LT é fonte de marca (uso em títulos/institucional).
+     Para parágrafos longos, recomenda-se uma sans-serif legível de sistema
+     em conjunto, ex: --font-body-fallback: "Inter", "Helvetica Neue", Arial, sans-serif; */
+
+  --fs-h1: clamp(2.25rem, 2.5vw + 1.25rem, 3.25rem);
+  --fs-h2: clamp(1.75rem, 2.5vw + 1rem, 2.75rem);
+  --fs-h3: clamp(1.25rem, 1.5vw + 1rem, 1.75rem);
+  --fs-body: 1rem;
+  --fs-small: 0.875rem;
+
+  --tracking-display: 0.04em;   /* Cinzel pede letter-spacing levemente aberto */
+  --tracking-label: 0.18em;     /* rótulos tipo "A D V O G A D O S" */
+
+  /* ---- Espaçamento ---- */
+  --space-1: 0.5rem;
+  --space-2: 1rem;
+  --space-3: 1.5rem;
+  --space-4: 2.5rem;
+  --space-5: 4rem;
+  --space-6: 6rem;
+
+  /* ---- Bordas / raio ---- */
+  --radius-sm: 4px;
+  --radius-md: 12px;
+  --radius-lg: 24px;
+
+  /* ---- Sombra ---- */
+  --shadow-elegant: 0 20px 60px -20px rgba(0, 0, 0, 0.45);
+}

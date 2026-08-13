@@ -1,0 +1,29 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Attorney",
+  "name": "Scariot & Provin Advogados",
+  "image": "/assets/favicon/android-chrome-512x512.png",
+  "telephone": "+55-46-99977-0731",
+  "email": "pprovin@hotmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Avenida Prefeito Adelarte Umiltro Debortoli, 641, sala 02, Centro",
+    "addressLocality": "São Jorge D'Oeste",
+    "addressRegion": "PR",
+    "postalCode": "85575-000",
+    "addressCountry": "BR"
+  },
+  "areaServed": "Brasil",
+  "priceRange": "$$",
+  "sameAs": [
+    "https://www.instagram.com/scarioteprovin",
+    "https://www.facebook.com/scarioteprovin"
+  ],
+  "knowsAbout": [
+    "Direito Trabalhista",
+    "Direito do Trabalhador",
+    "Trabalhadores de Frigorífico",
+    "Acidente de Trabalho",
+    "Direito do Caminhoneiro"
+  ]
+}

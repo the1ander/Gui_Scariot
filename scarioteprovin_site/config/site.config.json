@@ -1,0 +1,13 @@
+{
+  "projectName": "scarioteprovin_site",
+  "domain": "",
+  "client": "Scariot & Provin Advogados",
+  "theme": {
+    "primaryColor": "#FFCC45",
+    "font": "Cinzel / Optima Nova LT"
+  },
+  "seo": {
+    "title": "Scariot & Provin Advogados | Direito Trabalhista em todo o Brasil",
+    "description": "Advocacia especializada em Direito Trabalhista para trabalhador, frigorífico, acidente de trabalho e caminhoneiro, atendimento em todo o Brasil."
+  }
+}

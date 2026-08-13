@@ -1,0 +1,25 @@
+{
+  "razaoSocial": "Scariot & Provin Advogados",
+  "endereco": {
+    "logradouro": "Avenida Prefeito Adelarte Umiltro Debortoli, 641, sala 02",
+    "bairro": "Centro",
+    "cidade": "São Jorge D'Oeste",
+    "estado": "PR",
+    "cep": "85575-000",
+    "pais": "BR"
+  },
+  "contato": {
+    "email": "pprovin@hotmail.com",
+    "telefone": "+55 46 99977-0731",
+    "whatsapp": "+55 46 99977-0731",
+    "instagram": "@scarioteprovin",
+    "facebook": "@scarioteprovin"
+  },
+  "areaPrincipal": "Direito Trabalhista",
+  "nichos": [
+    { "id": "trabalhador", "label": "Trabalhador" },
+    { "id": "frigorifico", "label": "Frigorífico" },
+    { "id": "acidente-trabalho", "label": "Acidente de Trabalho" },
+    { "id": "caminhoneiro", "label": "Caminhoneiro" }
+  ]
+}

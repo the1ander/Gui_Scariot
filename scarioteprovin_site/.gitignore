@@ -1,0 +1,15 @@
+.DS_Store
+**/.DS_Store
+
+# Local editor state
+.vscode/
+.idea/
+
+# Local environment
+.env
+.env.*
+!config/.env.example
+
+# Temporary files
+*.tmp
+*.log
